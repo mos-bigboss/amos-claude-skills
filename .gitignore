@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# --- Custom Skills ---
+!skills/
+!skills/commit/
+!skills/commit/**
+!skills/design-inspiration/
+!skills/design-inspiration/**
+
+# --- Git metadata ---
+!.gitignore
